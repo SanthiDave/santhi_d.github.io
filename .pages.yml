@@ -1,0 +1,85 @@
+# Pages CMS config: https://pagescms.org/docs/configuration/
+# Sign in at https://app.pagescms.org with GitHub, pick this repo, and every
+# save becomes a commit on the branch you choose.
+#
+# Folder layout matches the Jekyll conversion: _projects/, _notes/, _data/.
+# Site settings (name, email, links) stay in _config.yml, edited in code.
+
+media:
+  input: assets/images
+  output: /assets/images
+
+content:
+  # Technical and other projects share one collection, split by `category`.
+  - name: projects
+    label: Projects
+    type: collection
+    path: _projects
+    filename: "{primary}.md"
+    view:
+      fields: [title, category, date, featured]
+      sort: [date, title]
+      default:
+        sort: date
+        order: desc
+    fields:
+      - { name: title, label: Title, type: string, required: true }
+      - name: category
+        label: Category
+        type: select
+        required: true
+        default: technical
+        options:
+          values:
+            - { value: technical, label: Technical project }
+            - { value: other, label: Other project }
+      - { name: summary, label: One-line summary, type: text }
+      - { name: date, label: Date, type: date }
+      - { name: tags, label: Tags, type: string, list: true }
+      - { name: repo_url, label: Repo URL, type: string }
+      - { name: demo_url, label: Demo URL, type: string }
+      - { name: image, label: Cover image, type: image }
+      - { name: featured, label: Show on home page, type: boolean, default: false }
+      - { name: body, label: Write-up, type: rich-text }
+
+  - name: notes
+    label: Notes
+    type: collection
+    path: _notes
+    filename: "{primary}.md"
+    view:
+      fields: [title, date]
+      default:
+        sort: date
+        order: desc
+    fields:
+      - { name: title, label: Title, type: string, required: true }
+      - { name: date, label: Date, type: date, required: true }
+      - { name: summary, label: Summary, type: text }
+      - { name: tags, label: Tags, type: string, list: true }
+      - { name: body, label: Body, type: rich-text }
+
+  # Home page sidebar (experience + education) as editable data.
+  - name: profile
+    label: Profile
+    type: file
+    path: _data/profile.yml
+    fields:
+      - { name: eyebrow, label: Role line above headline, type: string }
+      - { name: headline, label: Headline, type: string }
+      - { name: tagline, label: Tagline, type: string }
+      - name: experience
+        label: Experience
+        type: object
+        list: true
+        fields:
+          - { name: role, label: Role, type: string }
+          - { name: org, label: Organization, type: string }
+          - { name: dates, label: Dates, type: string }
+      - name: education
+        label: Education
+        type: object
+        list: true
+        fields:
+          - { name: degree, label: Degree, type: string }
+          - { name: school, label: School, type: string }
