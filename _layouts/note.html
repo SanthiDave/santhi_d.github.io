@@ -1,0 +1,14 @@
+---
+layout: default
+---
+<article class="simple-page entry">
+  <div class="eyebrow"><a href="{{ '/notes.html' | relative_url }}">NOTES</a></div>
+  <h2>{{ page.title }}</h2>
+  <div class="entry-meta">
+    {%- if page.date %}{{ page.date | date: '%B %-d, %Y' }}{% endif -%}
+    {%- if page.tags and page.tags.size > 0 %} &middot; {{ page.tags | join: ', ' }}{% endif -%}
+  </div>
+  <div class="entry-body">
+    {{ content }}
+  </div>
+</article>

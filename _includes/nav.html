@@ -1,0 +1,15 @@
+<nav class="topnav">
+  <a href="{{ '/index.html' | relative_url }}" class="brand">{{ site.title | upcase }}</a>
+  <div class="navlinks">
+    {%- assign section = page.url -%}
+    {%- if page.collection == 'notes' -%}{%- assign section = '/notes.html' -%}
+    {%- elsif page.collection == 'projects' and page.category == 'other' -%}{%- assign section = '/other-projects.html' -%}
+    {%- elsif page.collection == 'projects' -%}{%- assign section = '/technical-projects.html' -%}{%- endif -%}
+    {%- for item in site.data.navigation -%}
+      {%- assign active = false -%}
+      {%- if section == item.url -%}{%- assign active = true -%}{%- endif -%}
+      {%- if item.url == '/index.html' and section == '/' -%}{%- assign active = true -%}{%- endif %}
+    <a href="{{ item.url | relative_url }}"{% if active %} class="active"{% endif %}>{{ item.title }}</a>
+    {%- endfor %}
+  </div>
+</nav>
