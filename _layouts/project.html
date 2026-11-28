@@ -1,0 +1,24 @@
+---
+layout: default
+---
+{%- if page.category == 'other' %}{% assign back = '/other-projects.html' %}{% assign label = 'OTHER PROJECTS' %}
+{%- else %}{% assign back = '/technical-projects.html' %}{% assign label = 'TECHNICAL PROJECTS' %}{% endif %}
+<article class="simple-page entry">
+  <div class="eyebrow"><a href="{{ back | relative_url }}">{{ label }}</a></div>
+  <h2>{{ page.title }}</h2>
+  {%- if page.summary %}<p class="entry-lede">{{ page.summary }}</p>{% endif %}
+  <div class="entry-meta">
+    {%- if page.date %}{{ page.date | date: '%B %Y' }}{% endif -%}
+    {%- if page.tags and page.tags.size > 0 %} &middot; {{ page.tags | join: ', ' }}{% endif -%}
+  </div>
+  {%- if page.repo_url or page.demo_url %}
+  <div class="ctas">
+    {%- if page.repo_url %}<a href="{{ page.repo_url }}" class="btn">Code</a>{% endif %}
+    {%- if page.demo_url %}<a href="{{ page.demo_url }}" class="btn">Demo</a>{% endif %}
+  </div>
+  {%- endif %}
+  {%- if page.image %}<img class="entry-image" src="{{ page.image | relative_url }}" alt="">{% endif %}
+  <div class="entry-body">
+    {{ content }}
+  </div>
+</article>

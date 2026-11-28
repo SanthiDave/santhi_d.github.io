@@ -1,0 +1,24 @@
+# Home page content. Edit here (or in the browser editor) to update the hero and sidebar.
+eyebrow: AI ENGINEER · DATA SCIENTIST · AI PRODUCT MANAGER/TECHNICAL PROGRAM MANAGER
+headline: Solving real problems with AI — and shipping the solutions.
+tagline: Build, ship, learn, improve.
+
+experience:
+  - role: AI Engineer, Data Scientist
+    org: Soothsayer Analytics — Michigan
+    dates: May 2021 – Present
+  - role: Research Associate
+    org: Cooperative Institute for Great Lakes Research
+    dates: 2020 – 2021
+  - role: Senior Program Manager
+    org: SELCO Foundation — India
+    dates: 2015 – 2019
+  - role: Program Manager
+    org: InOpen Technologies, SINE, IIT Bombay — India
+    dates: 2013 – 2015
+
+education:
+  - degree: M.S., Geospatial Data Science / Environmental Informatics
+    school: University of Michigan
+  - degree: B.Tech., Mechanical Engineering
+    school: GITAM University
