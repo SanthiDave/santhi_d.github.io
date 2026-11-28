@@ -1,0 +1,42 @@
+# Site settings. Edit these and every page updates.
+title: Santhi Davedu
+description: >-
+  AI Engineer, Data Scientist, and AI Product Manager/Technical Program Manager.
+  Solving enterprise problems and shipping the solutions.
+author: Santhi Davedu
+email: santhi.dave@gmail.com
+linkedin: https://linkedin.com/in/santhidavedu
+github: https://github.com/santhidave
+# Uncomment once assets/resume.pdf exists to show the Resume button on Home.
+# resume: /assets/resume.pdf
+
+# baseurl is left unset on purpose: GitHub Pages fills it in from the repo name,
+# so links keep working if the repo is renamed or a custom domain is added.
+
+collections:
+  projects:
+    output: true
+    permalink: /projects/:name/
+  notes:
+    output: true
+    permalink: /notes/:name/
+
+defaults:
+  - scope: { path: "", type: projects }
+    values: { layout: project }
+  - scope: { path: "", type: notes }
+    values: { layout: note }
+  - scope: { path: "" }
+    values: { layout: default }
+
+# No gem theme: the site uses its own layouts and assets/css/style.css.
+theme: null
+markdown: kramdown
+plugins:
+  - jekyll-seo-tag
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor

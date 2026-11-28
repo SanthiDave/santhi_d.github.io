@@ -1,0 +1,11 @@
+# Top menu, in order. url is the page path.
+- title: Home
+  url: /index.html
+- title: Technical projects
+  url: /technical-projects.html
+- title: Other projects
+  url: /other-projects.html
+- title: Notes
+  url: /notes.html
+- title: Contact
+  url: /contact.html
