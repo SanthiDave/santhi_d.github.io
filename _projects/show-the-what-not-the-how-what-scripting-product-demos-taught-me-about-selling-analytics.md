@@ -4,13 +4,11 @@ title: >-
   Selling Analytics
 category: technical
 summary: >-
-  At a glance
-
-  Role: Planned, scripted and recorded product demo videos. Designed and
+  My Role: Planned, scripted and recorded product demo videos. Designed and
   developed some of the apps myself (frontend, backend and solution design) and
   implemented some for clients in production; my team members built the others.
 
-  Scope: 25+ demo videos for forecasting, planning and sales analytics apps,
+  Scope: 15+ demo videos for forecasting, planning and sales analytics apps,
   each about two to four minutes. The apps range from proofs of concept on
   synthetic data to solutions running in production on client data.
 
