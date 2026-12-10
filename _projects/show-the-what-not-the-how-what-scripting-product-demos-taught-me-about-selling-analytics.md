@@ -1,7 +1,5 @@
 ---
-title: >-
-  Show the What, Not the How: What Scripting Product Demos Taught Me About
-  Selling Analytics
+title: What Creating Technical Product Demos Taught Me About Selling Analytics
 category: technical
 summary: >-
   My Role: Planned, scripted and recorded product demo videos. Designed and
